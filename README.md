@@ -2,5 +2,5 @@ Systems and automation. I build the integrations, tooling, and automation that k
  
 Homelab on Proxmox. Self-host most things.
  
-[garrett@garrettkeith.com](mailto:garrett@garrettkeith.com) · [linkedin](https://linkedin.com/in/guffelman)
+[garrett@garrettkeith.com](mailto:garrett@garrettkeith.com)
  
